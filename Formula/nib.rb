@@ -5,9 +5,14 @@ class Nib < Formula
   license "MIT"
 
   on_macos do
-    url "https://github.com/getnib/nib/archive/refs/tags/v0.2.1.tar.gz"
-    sha256 "e0da5cab5e237e3990b16db2a635456a50489ecf2a9286ca7d0cf8a02c979728"
-    depends_on "rust" => :build
+    on_arm do
+      url "https://github.com/getnib/nib/releases/download/v0.2.1/nib-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "e81c46f56fcc99259d010ce05067a92451b097a88d2e952bdcb9417339a76055"
+    end
+    on_intel do
+      url "https://github.com/getnib/nib/releases/download/v0.2.1/nib-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "2d4734f3c91a7a2ee9aae2c66b115ef3d466a1b1c1a47b1bc914922074b4adcd"
+    end
   end
 
   on_linux do
@@ -22,11 +27,7 @@ class Nib < Formula
   end
 
   def install
-    if File.exist?("Cargo.toml")
-      system "cargo", "install", *std_cargo_args
-    else
-      bin.install "nib"
-    end
+    bin.install "nib"
   end
 
   test do
