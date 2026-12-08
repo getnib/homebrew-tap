@@ -13,11 +13,11 @@ class Nib < Formula
   on_linux do
     on_arm do
       url "https://github.com/getnib/nib/releases/download/v0.2.1/nib-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "66e964188b566d36e6d546a0814252eb13c27c0ada87c68e98e67b2cf9024b11"
+      sha256 "edaba9edf67932f873a1254602daf5c0d1a26ace98878ffca6f214ea1a7a128f"
     end
     on_intel do
       url "https://github.com/getnib/nib/releases/download/v0.2.1/nib-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d38d46fd956016ce51b74a8f650bd8ff7a82bd35c6b1fb1951674573d26617c3"
+      sha256 "4b03ec214746c8052d2ec3e1d47edf972c772026a73120b7d6943bd91f6f37b9"
     end
   end
 
