@@ -1,28 +1,28 @@
 class Nib < Formula
   desc "Minimal Rust AI agent loop: one bash tool, editable transcript, cost meter"
   homepage "https://getnib.github.io/nib/"
-  version "0.2.6"
+  version "0.2.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/getnib/nib/releases/download/v0.2.6/nib-v0.2.6-aarch64-apple-darwin.tar.gz"
-      sha256 "ea3be886bb1a0a0f29d34b7964acd9c6ef7b96ee5476444711cca0c5b0a6cac8"
+      url "https://github.com/getnib/nib/releases/download/v0.2.7/nib-v0.2.7-aarch64-apple-darwin.tar.gz"
+      sha256 "1d42eafdf045a2f63fc525e5881942d04c78316561a1ac16b3098349606eb223"
     end
     on_intel do
-      url "https://github.com/getnib/nib/releases/download/v0.2.6/nib-v0.2.6-x86_64-apple-darwin.tar.gz"
-      sha256 "efb02596450756a3fb7944553ef861e6e5429aa62de20a5ce5e19a3277e969d6"
+      url "https://github.com/getnib/nib/releases/download/v0.2.7/nib-v0.2.7-x86_64-apple-darwin.tar.gz"
+      sha256 "3fe3fd79f39743a3d62d4a008651047cff0b09633576cb238a0acdcd1d6f28ab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getnib/nib/releases/download/v0.2.6/nib-v0.2.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a41f66e26a91296806cc14a91928160e53ae21eb8821450c7dffe48c7f620ed0"
+      url "https://github.com/getnib/nib/releases/download/v0.2.7/nib-v0.2.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b0ad52960b40df5b306fb74af1bd27680c5e58838beb03a649dcaaf2df640cff"
     end
     on_intel do
-      url "https://github.com/getnib/nib/releases/download/v0.2.6/nib-v0.2.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9bae9c20642b88dd4113e2cdb035f9d8cecbaf4f97b082cee158b2a5372f6125"
+      url "https://github.com/getnib/nib/releases/download/v0.2.7/nib-v0.2.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1004395d7aedf9b4590f9f7aabff537d49a8264a2c84b7d71f91bd023749ad69"
     end
   end
 
