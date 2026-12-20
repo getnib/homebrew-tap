@@ -2,7 +2,7 @@ name: Update formula to latest release
 
 on:
   schedule:
-    - cron: "23 7 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
