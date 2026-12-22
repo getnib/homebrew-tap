@@ -1,28 +1,28 @@
 class Nib < Formula
   desc "Minimal coding-agent harness: one binary, one bash tool, editable transcripts, cost meter"
   homepage "https://github.com/getnib/nib"
-  version "0.3.8"
+  version "0.3.9"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/getnib/nib/releases/download/v0.3.8/nib-v0.3.8-aarch64-apple-darwin.tar.gz"
-      sha256 "75f648f850d252d149430229b6a9fb20697980435c3b0154d9122bfcb1250d2c"
+      url "https://github.com/getnib/nib/releases/download/v0.3.9/nib-v0.3.9-aarch64-apple-darwin.tar.gz"
+      sha256 "57244b5e7c163cea1925cc44368f08aaffe3c53ca5dbf5b9a65653dbec5986e3"
     end
     on_intel do
-      url "https://github.com/getnib/nib/releases/download/v0.3.8/nib-v0.3.8-x86_64-apple-darwin.tar.gz"
-      sha256 "cd10077280e0448de7f1cba8d178925032757a10ec755ff25bf305a417d3b67a"
+      url "https://github.com/getnib/nib/releases/download/v0.3.9/nib-v0.3.9-x86_64-apple-darwin.tar.gz"
+      sha256 "09f1b729da313b8096b4e1232bc395fd314d5f91f311467549c2a1a69a9bc3ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getnib/nib/releases/download/v0.3.8/nib-v0.3.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ff82cc77465263488354dbb19fb0fa22c0038b69c59b2834244bbf90a7363ccf"
+      url "https://github.com/getnib/nib/releases/download/v0.3.9/nib-v0.3.9-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2bb30e8d18b15306b0a34820bf070fedd1038ea9e0891a2a3643e53dd1460865"
     end
     on_intel do
-      url "https://github.com/getnib/nib/releases/download/v0.3.8/nib-v0.3.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a6b31d5d348ea738f341fccce730e21280ca69e68ee7318b94114495d1f9eddb"
+      url "https://github.com/getnib/nib/releases/download/v0.3.9/nib-v0.3.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6fdd339d6799ef39b802928188ae402a0e5cdf1ab22b1a60818448a353388a13"
     end
   end
 
